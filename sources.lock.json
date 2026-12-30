@@ -103,6 +103,14 @@
       "commit": "72b50b3a8e3730d0d4f715cb8202740894414f74",
       "dest": "skills/github/git-commit",
       "license": "MIT"
+    },
+    "qingyuna-answer-me-with-html": {
+      "kind": "git",
+      "repo": "https://github.com/QingYunA/answer-me-with-html.git",
+      "ref": "main",
+      "commit": "0cb929d89232ab64a70c96620410f026a43b087a",
+      "dest": "skills/qingyuna/answer-me-with-html",
+      "license": "MIT"
     }
   }
 }

@@ -79,5 +79,6 @@ curl -fsSL https://raw.githubusercontent.com/AK12-Official/set-up/main/scripts/s
 | `dreambigou-eli5` | `skills/dreambigou/eli5` | MIT |
 | `cocoon-ai-architecture-diagram` | `skills/cocoon-ai/architecture-diagram` | MIT |
 | `github-git-commit` | `skills/github/git-commit` | MIT |
+| `qingyuna-answer-me-with-html` | `skills/qingyuna/answer-me-with-html` | [MIT](licenses/qingyuna-answer-me-with-html.txt) |
 
 </details>

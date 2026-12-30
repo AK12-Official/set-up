@@ -127,3 +127,12 @@ ref = "main"
 path = "skills/git-commit"
 dest = "skills/github/git-commit"
 license = "MIT"
+
+[[sources]]
+id = "qingyuna-answer-me-with-html"
+kind = "git"
+repo = "https://github.com/QingYunA/answer-me-with-html.git"
+ref = "main"
+path = "skills/answer-me-with-html"
+dest = "skills/qingyuna/answer-me-with-html"
+license = "MIT"
